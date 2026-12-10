@@ -1,0 +1,62 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "23 1 * * *" # daily, 06:53 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      # Start from yesterday's files, so a failed source never leaves a broken image.
+      - name: Restore previous cards
+        run: |
+          mkdir -p dist
+          if git fetch --depth=1 origin output; then
+            git --work-tree=dist checkout origin/output -- . || true
+          fi
+
+      - name: Build stat cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          LEETCODE_USER: ABSxBOSS
+        run: python scripts/build_cards.py --out dist
+
+      - name: Build contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#0b1020,#0e4f5c,#0e7490,#22d3ee,#a78bfa
+
+      - name: Publish to the output branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          rm -rf .git
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Update profile cards $(date -u +%F)"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

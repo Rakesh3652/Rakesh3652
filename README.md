@@ -1,78 +1,93 @@
-<!-- Animated wave header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Rakesh%20Prajapati&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20React&descSize=18&descAlignY=58&animation=fadeIn" />
+<a href="https://rakesh-prajapati.vercel.app">
+  <img src="assets/hero.svg" width="100%" alt="Rakesh Prajapati — AI Engineer and Full-Stack Developer" />
+</a>
 
-<!-- Typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=640&lines=Final-year+Computer+Engineering+(Cyber+Security)+student;Backend+with+Java+%2B+Spring+Boot+%2B+PostgreSQL;Frontend+with+React+%2B+Tailwind+CSS;Solving+DSA+problems+every+day;Currently+building%3A+Expense+Tracker+%E2%86%92+Docker+%E2%86%92+AWS" alt="Typing SVG" />
+  <a href="https://rakesh-prajapati.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Ask_my_AI-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1020" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rakesh-prajapati-51b86a290"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/ABSxBOSS/"><img src="https://img.shields.io/badge/LeetCode-ABSxBOSS-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0b1020" alt="LeetCode" /></a>
+  <a href="mailto:rakeshp8108@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-a78bfa?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1020" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Rakesh3652&label=Profile%20views&color=22d3ee&style=for-the-badge&labelColor=0b1020" alt="Profile views" />
 </p>
-
-<!-- Contact badges -->
-<p align="center">
-  <a href="https://linkedin.com/in/rakesh-prajapati-51b86a290"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:rakeshp8108@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Rakesh3652&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" />
-</p>
-
----
 
 ## About me
 
-```java
-public class Rakesh {
-    String role       = "Aspiring Software Developer";
-    String education  = "B.E. Computer Engineering (Cyber Security), TCET Mumbai — 2027";
-    String[] focus    = {"Backend engineering", "Full-stack web apps", "DevOps & Cloud"};
-    String learning   = "Docker, GitHub Actions CI/CD, AWS";
-    String experience = "Full Stack Java Developer Intern @ Labmentix";
-    boolean openToWork = true;
-}
+```python
+class Rakesh:
+    role       = "AI Engineer · Full-Stack Developer"
+    education  = "B.E. Computer Engineering (Cyber Security), TCET Mumbai — 2027"
+    experience = "Full Stack Java Developer Intern @ Labmentix (Dec 2025 – Apr 2026)"
+    building   = ["RAG systems that cite their sources", "LLM apps with guardrails", "full-stack web apps"]
+    stack      = ["Python", "FastAPI", "Java", "Spring Boot", "React", "PostgreSQL + pgvector"]
+    background = "OWASP TCET working committee · TryHackMe · Cisco cybersecurity certified"
+    ask_me     = "anything at rakesh-prajapati.vercel.app — my AI answers with sources"
 ```
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rakesh3652/portfolio">AI Portfolio + RAG chatbot</a></h3>
+      Self-updating portfolio with a guarded RAG assistant: hybrid search, re-ranking, streaming answers with sources, daily GitHub/LeetCode sync and an admin knowledge manager. <b>100% on a 22-case eval, 10/10 red-team attacks blocked.</b>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-0b1020?style=flat-square&logo=fastapi" /> <img src="https://img.shields.io/badge/React-0b1020?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/pgvector-0b1020?style=flat-square&logo=postgresql" /> <img src="https://img.shields.io/badge/Groq-0b1020?style=flat-square" />
+      <br/><a href="https://rakesh-prajapati.vercel.app"><b>Live →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rakesh3652/securedocs-ai">SecureDocs AI</a></h3>
+      Chat with your documents, securely: a RAG pipeline with chunking, embeddings, retrieval and grounded answers, built and evaluated from scratch.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-0b1020?style=flat-square&logo=python" /> <img src="https://img.shields.io/badge/RAG-0b1020?style=flat-square" /> <img src="https://img.shields.io/badge/LLM-0b1020?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rakesh3652/hireflow-ai">HireFlow AI</a></h3>
+      AI-assisted hiring platform built with Spring Boot and Angular.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Spring_Boot-0b1020?style=flat-square&logo=springboot" /> <img src="https://img.shields.io/badge/Angular-0b1020?style=flat-square&logo=angular" /> <img src="https://img.shields.io/badge/Java-0b1020?style=flat-square&logo=openjdk" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rakesh3652/moderation-guard">Moderation Guard</a></h3>
+      Chrome extension that flags harmful images and text in the browser with a TensorFlow.js classifier, OCR and a lexicon scorer.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/TensorFlow.js-0b1020?style=flat-square&logo=tensorflow" /> <img src="https://img.shields.io/badge/Chrome_MV3-0b1020?style=flat-square&logo=googlechrome" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rakesh3652/intentos">IntentOS</a></h3>
+      Hackathon project built in 3 days on a Spring Boot backend.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Spring_Boot-0b1020?style=flat-square&logo=springboot" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rakesh3652/edemy-lms">Edemy LMS</a></h3>
+      Full MERN learning platform with courses, payments and an educator dashboard — live on Vercel.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/MongoDB-0b1020?style=flat-square&logo=mongodb" /> <img src="https://img.shields.io/badge/Express-0b1020?style=flat-square&logo=express" /> <img src="https://img.shields.io/badge/React-0b1020?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/Node.js-0b1020?style=flat-square&logo=nodedotjs" />
+    </td>
+  </tr>
+</table>
 
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,react,tailwind,nodejs,express,postgres,mysql,mongodb&perline=10" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,maven,postman,vscode,idea,cpp,python&perline=10" />
-</p>
-
-**Currently learning**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,aws" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,angular,tailwind,fastapi,spring,nodejs,express&theme=dark" alt="Languages and frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,docker,git,github,githubactions,vercel,linux,postman&theme=dark" alt="Tools" />
 </p>
 
-## Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [TechShowcase](https://github.com/Rakesh3652/techshowcase) | Project-discovery platform with auth and REST APIs | Java, Spring Boot, PostgreSQL, Tailwind |
-| [Portfolio CMS](https://github.com/Rakesh3652/portfolio-ui) | Content management platform with an admin dashboard | React, Node.js, Express, PostgreSQL |
-| [Blogging](https://github.com/Rakesh3652/blogging) | CRUD blogging app | Spring Boot, PostgreSQL |
-| Expense Tracker *(in progress)* | Built in phases: Java → Spring Boot API → React → Docker → CI/CD → AWS | Java, Spring Boot, React, Docker, AWS |
-
-## GitHub stats
+## Live stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rakesh3652&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakesh3652&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rakesh3652&theme=tokyonight&hide_border=true" />
+  <img src="https://raw.githubusercontent.com/Rakesh3652/Rakesh3652/output/github-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/Rakesh3652/Rakesh3652/output/leetcode-stats.svg" width="49%" alt="LeetCode stats" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rakesh3652&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://raw.githubusercontent.com/Rakesh3652/Rakesh3652/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </p>
 
-<!-- Snake eating contributions (generated by .github/workflows/snake.yml) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rakesh3652/Rakesh3652/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rakesh3652/Rakesh3652/output/github-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Rakesh3652/Rakesh3652/output/github-snake.svg" />
-  </picture>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=110&section=footer" />
+<p align="center"><sub>Cards and snake are regenerated every day by a GitHub Action in this repo.</sub></p>
